@@ -34,6 +34,8 @@ Explore my internship journey here! - <a href="https://github.com/guffcodes/S3_C
     <img src="https://img.shields.io/badge/pandas-orange?style=for-the-badge&logo=pandas&logoColor=white"/>
     <img src="https://img.shields.io/badge/wireshark-blue?style=for-the-badge&logo=wireshark&logoColor=white"/>
     <img src="https://img.shields.io/badge/burp suite pro-orange?&style=for-the-badge&logo=burpsuite&logoColor=white" />
+    <img src="https://img.shields.io/badge/splunk-white?&style=for-the-badge&logo=splunk&logoColor=black" />
+
     <!--
     <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
     <img src="https://img.shields.io/badge/-Suricata-EF3B2D?&style=for-the-badge&logo=Suricata&logoColor=white" />
@@ -50,7 +52,6 @@ Explore my internship journey here! - <a href="https://github.com/guffcodes/S3_C
 
 ### Platforms
 <div>
-    <img src="https://img.shields.io/badge/-Microsoft%20Azure-0089D6?&style=for-the-badge&logo=msazure&logoColor=white" />
     <img src="https://img.shields.io/badge/-visual studio code-darkblue?&style=for-the-badge&logo=vscode&logoColor=white" />
     <img src="https://img.shields.io/badge/-tableau desktop-gray?&style=for-the-badge&logo=simpleanalytics&logoColor=white" />
     <img src="https://img.shields.io/badge/-microsoft excel-green?&style=for-the-badge&logo=readthedocs&logoColor=white" />
