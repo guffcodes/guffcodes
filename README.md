@@ -3,7 +3,7 @@
 
               
 
-I'm an IT student at Rutgers University with a Cybersecurity concentration. I'm always exploring new technologies and sharing what I learn along the way. 
+Hey! I'm a Penetration Tester at CVP, always exploring new technologies and sharing what I learn along the way.
 Feel free to explore my repositories, and let's connect! 🤝
 
 ## Solutions³ LLC Internship
@@ -13,10 +13,10 @@ Explore my internship journey here! - <a href="https://github.com/guffcodes/S3_C
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
-| API Integration                                | <a href="https://github.com/guffcodes/programming_portfolio/blob/python/automation_projects/weather_fetcher.py">Weather Fetcher|</a>|
-| Network Configuration                          | <a href="https://www.linkedin.com/in/johntomaro/details/projects/1737861707707/single-media-viewer/?profileId=ACoAAD9WExIBayOeWuHHLKkjU-I34YKI9A8vms8">VM & Web Server|</a>|
-| Model Optimization for ML                      | <a href="https://github.com/guffcodes/programming_portfolio/blob/python/ML_Web_App/app.py">Machine Learning Web App|</a>|
-| Python Automation                              | <a href="https://github.com/guffcodes/programming_portfolio/tree/python/automation_projects">Automation Projects|</a>|
+| Technical Security Reporting                   | <a href="https://github.com/guffcodes/S3_Cyber_Internship/blob/main/Incident%20Response/-Incident_Response_Overview.pdf">Incident Response Overview|</a>|
+| Network Configuration                          | <a href="https://github.com/guffcodes/S3_Cyber_Internship/blob/main/Cyber%20Essentials/Falconi_Network_Diagram.jpeg">Network Topology|</a>|
+| Enumeration/Reconnaissance                     | <a href="https://github.com/guffcodes/programming_portfolio/blob/python/ML_Web_App/app.py">Recon Findings Summary|</a>|
+| Python Automation                              | <a href="https://github.com/guffcodes/Python_Hub/tree/main/Python%20Scripts">Automation Projects|</a>|
 
 
 ## Tools
