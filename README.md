@@ -37,6 +37,7 @@ Explore my internship journey here! - <a href="https://github.com/guffcodes/S3_C
     <img src="https://img.shields.io/badge/splunk-white?&style=for-the-badge&logo=splunk&logoColor=black" />
     <img src="https://img.shields.io/badge/sonarqube-blue?&style=for-the-badge&logo=sonarqubeserver&logoColor=white" />
     <img src="https://img.shields.io/badge/postman-orange?&style=for-the-badge&logo=postman&logoColor=white" />
+    <img src="https://img.shields.io/badge/command line-gray?&style=for-the-badge&logo=gnometerminal&logoColor=white" />
     <!--
     <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
     <img src="https://img.shields.io/badge/-Suricata-EF3B2D?&style=for-the-badge&logo=Suricata&logoColor=white" />
@@ -53,7 +54,7 @@ Explore my internship journey here! - <a href="https://github.com/guffcodes/S3_C
 
 ### Platforms
 <div>
-    <img src="https://img.shields.io/badge/-visual studio code-darkblue?&style=for-the-badge&logo=vscode&logoColor=white" />
+    <img src="https://img.shields.io/badge/-vs code-blue?&style=for-the-badge&logo=vscodium&logoColor=white" />
     <img src="https://img.shields.io/badge/-tableau desktop-gray?&style=for-the-badge&logo=simpleanalytics&logoColor=white" />
     <img src="https://img.shields.io/badge/-microsoft excel-green?&style=for-the-badge&logo=readthedocs&logoColor=white" />
     <img src="https://img.shields.io/badge/-codepen-black?&style=for-the-badge&logo=codepen&logoColor=white" />
@@ -66,10 +67,9 @@ Explore my internship journey here! - <a href="https://github.com/guffcodes/S3_C
     <img src="https://img.shields.io/badge/-Sheets-green?&style=for-the-badge&logo=googlesheets&logoColor=white" />
     <img src="https://img.shields.io/badge/-Colab-yellow?&style=for-the-badge&logo=googlecolab&logoColor=white" />
     <img src="https://img.shields.io/badge/-hack the box-green?&style=for-the-badge&logo=hackthebox&logoColor=white" />
-    <img src="https://img.shields.io/badge/-cisco packet tracer- black?&style=for-the-badge&logo=cisco&logoColor=white" />
-    
-    
-
+    <img src="https://img.shields.io/badge/-cisco packet tracer-black?&style=for-the-badge&logo=cisco&logoColor=white" />
+    <img src="https://img.shields.io/badge/-jira-blue?&style=for-the-badge&logo=jira&logoColor=white" />
+    <img src="https://img.shields.io/badge/-confluence-gray?&style=for-the-badge&logo=confluence&logoColor=white" />
 </div>
 
 
