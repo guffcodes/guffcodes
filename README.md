@@ -2,8 +2,7 @@
 <a href="https://www.linkedin.com/in/johntomaro"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
               
-Glad you could make it!
-
+Welcome!
 
 I'm a Penetration Tester at CVP, always exploring new technologies and sharing what I learn along the way.
 Feel free to explore my repositories, and let's connect! 🤝
