@@ -2,8 +2,7 @@
 <a href="https://www.linkedin.com/in/johntomaro"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
               
-
-Hey! I'm a Penetration Tester at CVP, always exploring new technologies and sharing what I learn along the way.
+Glad you could make it! -- I'm a Penetration Tester at CVP, always exploring new technologies and sharing what I learn along the way.
 Feel free to explore my repositories, and let's connect! 🤝
 
 ## Solutions³ LLC Internship
@@ -16,6 +15,7 @@ Explore my internship journey here! - <a href="https://github.com/guffcodes/S3_C
 | Technical Security Reporting                   | <a href="https://github.com/guffcodes/S3_Cyber_Internship/blob/main/Incident%20Response/-Incident_Response_Overview.pdf">Incident Response Overview|</a>|
 | Network Configuration                          | <a href="https://github.com/guffcodes/S3_Cyber_Internship/blob/main/Cyber%20Essentials/Falconi_Network_Diagram.jpeg">Network Topology|</a>|
 | Enumeration/Reconnaissance                     | <a href="https://github.com/guffcodes/programming_portfolio/blob/python/ML_Web_App/app.py">Recon Findings Summary|</a>|
+| Security Log Analysis                          | <a href="https://github.com/guffcodes/S3_Cyber_Internship/blob/main/Incident%20Response/Falconi_BruteForce_Report.pdf">Brute Force Incident Report|</a>|
 | Python Automation                              | <a href="https://github.com/guffcodes/Python_Hub/tree/main/Python%20Scripts">Automation Projects|</a>|
 
 
@@ -79,7 +79,6 @@ Explore my internship journey here! - <a href="https://github.com/guffcodes/S3_C
   <a href="https://www.credly.com/badges/fb3360f2-abac-4300-9f45-3c7ed19580d3/public_url"> <img src="https://img.shields.io/badge/-Security+-red?style=for-the-badge&logo=comptia&logoColor=white"/> </a>
   <a href="https://www.credly.com/earner/earned/badge/82be4b52-2abd-46a4-82f5-f036917079b9"> <img src="https://img.shields.io/badge/-NIST Cybersecurity Foundation-purple?style=for-the-badge&logo=activeloop&logoColor=white"/> </a>  
   <a href="https://www.credly.com/badges/97275372-c3b8-45cb-98b3-b287899126ea/linked_in_profile"> <img src="https://img.shields.io/badge/-Google Cybersecurity Certificate-005FCC?style=for-the-badge&logo=google&logoColor=white"/> </a>  
-  <a href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/mfxGwGDp6WkQmtmTf/vcKAB5yYAgvemepGQ_mfxGwGDp6WkQmtmTf_nDAeEqAE4cSCjBeqM_1737740433517_completion_certificate.pdf"> <img src="https://img.shields.io/badge/-Cybersecurity Job Sim-red?style=for-the-badge&logo=mastercard&logoColor=white"/> </a>  
   <!--
   <a href="https://www.credly.com/badges/85f27c12-02fe-4905-916b-dd31da9bc26a/public_url"> <img src="https://img.shields.io/badge/-ISC2%20Certified%20in%20Cybersecurity-00552E?style=for-the-badge"/> </a>
     <a href="https://www.credly.com/badges/b34f83a9-25f6-4f24-9caf-5e953326416c/public_url"> <img src="https://img.shields.io/badge/-CompTIA%20A%2B-D22630?style=for-the-badge&logo=CompTIA&logoColor=white" /> </a>
@@ -95,11 +94,12 @@ Explore my internship journey here! - <a href="https://github.com/guffcodes/S3_C
 </div>
 
 ## Projects
-- Machine Learning Web App
-- Virtual Machine and Web Server
+- High Severity PII Exposure Assessment
+- AWS WAF File Upload Remediation
+- Incident Response Plan
+- Tabletop Exercise
 - Cisco Packet Tracer Topology Model
+- Machine Learning Web App
 - QR Code Generator
-- Weather Fetcher
-- PDF Merger
 
 
