@@ -33,8 +33,11 @@ Explore my internship journey here! - <a href="https://github.com/guffcodes/S3_C
     <img src="https://img.shields.io/badge/numpy-yellow?style=for-the-badge&logo=numpy&logoColor=white"/>
     <img src="https://img.shields.io/badge/pandas-orange?style=for-the-badge&logo=pandas&logoColor=white"/>
     <img src="https://img.shields.io/badge/wireshark-blue?style=for-the-badge&logo=wireshark&logoColor=white"/>
-    <img src="https://img.shields.io/badge/burp suite pro-orange?&style=for-the-badge&logo=burpsuite&logoColor=white" />
+    <img src="https://img.shields.io/badge/burp suite pro-indigo?&style=for-the-badge&logo=burpsuite&logoColor=white" />
     <img src="https://img.shields.io/badge/splunk-white?&style=for-the-badge&logo=splunk&logoColor=black" />
+    <img src="https://img.shields.io/badge/sonarqubeserver-blue?&style=for-the-badge&logo=SonarQube&logoColor=white" />
+    <img src="https://img.shields.io/badge/postman-orange?&style=for-the-badge&logo=postman&logoColor=white" />
+
 
     <!--
     <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
