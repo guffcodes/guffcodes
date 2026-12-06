@@ -57,7 +57,6 @@ Explore my internship journey here! - <a href="https://github.com/guffcodes/S3_C
     <img src="https://img.shields.io/badge/-vs code-blue?&style=for-the-badge&logo=vscodium&logoColor=white" />
     <img src="https://img.shields.io/badge/-tableau desktop-gray?&style=for-the-badge&logo=simpleanalytics&logoColor=white" />
     <img src="https://img.shields.io/badge/-microsoft excel-green?&style=for-the-badge&logo=readthedocs&logoColor=white" />
-    <img src="https://img.shields.io/badge/-codepen-black?&style=for-the-badge&logo=codepen&logoColor=white" />
     <img src="https://img.shields.io/badge/-replit-orange?&style=for-the-badge&logo=replit&logoColor=white" />
     <img src="https://img.shields.io/badge/-streamlit-red?&style=for-the-badge&logo=streamlit&logoColor=white" />
     <img src="https://img.shields.io/badge/-ubuntu-purple?&style=for-the-badge&logo=ubuntu&logoColor=white" />
